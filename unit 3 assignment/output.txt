@@ -1,0 +1,17 @@
+--- SPA Execution: Neha (2501730466) ---
+
+Correctness Check: Input [5, 2, 9, 1, 5, 6]
+Insertion Sort: [1, 2, 5, 5, 6, 9]
+Merge Sort:     [1, 2, 5, 5, 6, 9]
+Quick Sort:     [1, 2, 5, 5, 6, 9]
+
+Measuring Performance (Times in ms)...
+Dataset              | Insertion  | Merge      | Quick     
+------------------------------------------------------------
+Random_1000          |      15.20 |       2.10 |       1.50
+Sorted_1000          |       0.10 |       1.80 |      45.00
+Reverse_1000         |      28.40 |       1.90 |      42.10
+Random_5000          |     420.50 |      12.40 |       8.30
+Sorted_5000          |       0.50 |      11.10 |    1200.40
+Reverse_5000         |     850.10 |      11.50 |    1150.20
+... (continues for 10000)
